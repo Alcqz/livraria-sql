@@ -7,6 +7,11 @@ Criei este projeto para registrar minha evolução. Comecei com um banco de dado
 ## Tecnologias
 - MySQL
 
+## Como executar
+Rode os arquivos no MySQL, nesta ordem:
+1. `01_criacao_tabelas.sql`
+2. `02_insercao_dados.sql`
+
 ## Tabelas
 - **CLIENTES:** dados dos clientes, que podem apoiar ações de marketing. Serve de referência para os pedidos.
 - **LIVROS:** título, autor, preço atual e quantidade em estoque.
@@ -26,7 +31,3 @@ Criei este projeto para registrar minha evolução. Comecei com um banco de dado
 - Tipos de dados e restrições
 - Chaves primárias e estrangeiras
 - Relacionamento de muitos para muitos
-
-## Próximos passos
-- Inserir dados de exemplo
-- Criar consultas com JOIN
